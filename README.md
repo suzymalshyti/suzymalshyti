@@ -32,6 +32,9 @@ usually find me at a Pilates class, drinking matcha, traveling, or trying a new 
 
 **Data Science Assignments:** Developing skills in data visualization, programming, and working with data as part of my Data Science minor.
 
+**Starbucks Nutrition Machine Learning App:** Developed an interactive Streamlit application that allows users to explore Starbucks nutritional data and predict nutritional values using supervised machine learning. Implemented Linear Regression and K-Nearest Neighbors Regression, customizable hyperparameters, and data visualizations to evaluate model performance and explore relationships between nutritional variables.
+
+
 
 ## Goals
 
