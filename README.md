@@ -34,7 +34,7 @@ usually find me at a Pilates class, drinking matcha, traveling, or trying a new 
 
 **Starbucks Nutrition Machine Learning App:** Developed an interactive Streamlit application that allows users to explore Starbucks nutritional data and predict nutritional values using supervised machine learning. Implemented Linear Regression and K-Nearest Neighbors Regression, customizable hyperparameters, and data visualizations to evaluate model performance and explore relationships between nutritional variables.
 
-**Christmas Tree Sales Machine Learning App: Developing an interactive Streamlit application that explores real and artificial Christmas tree sales, pricing, and purchasing patterns using unsupervised machine learning. Implementing K-Means Clustering, Hierarchical Clustering, and Principal Component Analysis (PCA), along with customizable hyperparameters and interactive data visualizations to identify patterns and relationships within the dataset.
+**Christmas Tree Sales Machine Learning App:** Developing an interactive Streamlit application that explores real and artificial Christmas tree sales, pricing, and purchasing patterns using unsupervised machine learning. Implementing K-Means Clustering, Hierarchical Clustering, and Principal Component Analysis (PCA), along with customizable hyperparameters and interactive data visualizations to identify patterns and relationships within the dataset.
 
 
 ## Goals
